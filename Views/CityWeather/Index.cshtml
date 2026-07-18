@@ -1,0 +1,23 @@
+﻿
+@model IEnumerable<WeatherApplication_MVC_Practice.Models.CityDetail>;
+
+<html>
+    <head>
+        <title>Wheather Details</title>
+    </head>
+    <body>
+
+        @foreach (var city in Model)
+        {
+            <div>
+                <h1>City: @city.CityName</h1>
+                <p>Temperature: @city.WeatherTemperature</p>
+                <p>@city.CityDateTime</p>
+                <a href="/MoreWeatherDetails/@city.CityUniqueCode" > More Details </a>
+            </div>
+        }
+    </body>
+</html>
+
+
+
